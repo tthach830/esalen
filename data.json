@@ -16,12 +16,10 @@
     "url": "https://esalen.secure.retreat.guru/program/esalen-volunteer-day-pass-cabins/?form=1&lang=en"
   },
   "Farm & Garden": {
-    "status": "Available",
+    "status": "No availability",
     "window": "December 29, 2026 and January 9, 2027",
-    "available_dates": [
-      "Fri, January 08, 2027"
-    ],
+    "available_dates": [],
     "url": "https://esalen.secure.retreat.guru/program/esalen-volunteer-day-pass-farm-garden/?form=1&lang=en"
   },
-  "last_updated": "2026-12-26 09:30:14 AM PST"
+  "last_updated": "2026-12-26 01:32:09 PM PST"
 }
