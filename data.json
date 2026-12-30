@@ -1,23 +1,24 @@
 {
   "Kitchen": {
     "status": "Available",
-    "window": "December 30, 2026 and January 12, 2027",
+    "window": "December 31, 2026 and January 13, 2027",
     "available_dates": [
-      "Mon, January 11, 2027"
+      "Mon, January 11, 2027",
+      "Tue, January 12, 2027"
     ],
     "url": "https://esalen.secure.retreat.guru/program/esalen-volunteer-day-pass-kitchen/?form=1&lang=en"
   },
   "Cabins": {
     "status": "No availability",
-    "window": "January 1, 2027 and January 12, 2027",
+    "window": "January 1, 2027 and January 13, 2027",
     "available_dates": [],
     "url": "https://esalen.secure.retreat.guru/program/esalen-volunteer-day-pass-cabins/?form=1&lang=en"
   },
   "Farm & Garden": {
     "status": "No availability",
-    "window": "January 1, 2027 and January 12, 2027",
+    "window": "January 1, 2027 and January 13, 2027",
     "available_dates": [],
     "url": "https://esalen.secure.retreat.guru/program/esalen-volunteer-day-pass-farm-garden/?form=1&lang=en"
   },
-  "last_updated": "2026-12-29 09:34:31 PM PST"
+  "last_updated": "2026-12-30 05:53:01 AM PST"
 }
